@@ -1,0 +1,7 @@
+Set-Location : A positional parameter cannot be found that accepts argument 'loqui\loqui'.
+At line:1 char:1
++ Set-Location d:\Projects\PROJECT loqui\loqui; npm run dev -- --host 1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Set-Location], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+ 

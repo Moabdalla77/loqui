@@ -1,0 +1,256 @@
+{
+  "brand": "LOQUI",
+  "navigation": [
+    { "label": "Home", "target": "header" },
+    { "label": "Feature", "target": "bigfeatures" },
+    { "label": "Speciality", "target": "speciality" },
+    { "label": "Gallery", "target": "gallery" },
+    { "label": "Feedback", "target": "feedback" },
+    { "label": "Contact Us", "target": "contact" }
+  ],
+  "hero": {
+    "image": "/img/LUCY2.png",
+    "imageAlt": "LOQUI",
+    "headlineStrong": "Face Your Fears For",
+    "headlineRest": "a better life",
+    "description": "Loqui presents lifestyle recommendations to the patients and educating them on social anxiety and coping mechanisms. It also provides training to the patients to deal with their fears by Virtual Reality Exposure Therapy (VRET). Providing other activities for the users to help them become calmer and more peaceful.",
+    "downloadButtons": [
+      {
+        "label": "Google Play",
+        "subLabel": "Get it on",
+        "iconClass": "fa-brands fa-android pull-left",
+        "href": "#",
+        "animationClass": "fadeInLeft"
+      },
+      {
+        "label": "App store",
+        "subLabel": "Get it on",
+        "iconClass": "fa-brands fa-apple pull-left",
+        "href": "#",
+        "animationClass": "fadeInRight"
+      }
+    ]
+  },
+  "video": {
+    "title": "FEATURES",
+    "image": "/img/feature.jpg",
+    "imageAlt": "feature",
+    "description": ""
+  },
+  "bigFeatures": {
+    "leftItems": [
+      {
+        "title": "Virtual Reality",
+        "iconClass": "fa-solid fa-vr-cardboard",
+        "description": "(VRET) has been shown to be an effective technique for reducing social anxiety. So, we had to provide a system that support VRET and a set of activities and challenges to help the patient face his fears."
+      },
+      {
+        "title": "3D Modeling",
+        "iconClass": "fa-brands fa-unity",
+        "description": "One of the most important features in our application is the training methods, which are a set of levels, in which we simulate a set of situations that a social anxiety patient avoids in real life, in order to train him to deal with it."
+      },
+      {
+        "title": "Chat Bot",
+        "iconClass": "fa-solid fa-robot",
+        "description": "The system provides users with Chat about anything that is on their mind with Loqui an advanced AI that is always there to support them on their journey."
+      }
+    ],
+    "rightItems": [
+      {
+        "title": "Meditation",
+        "iconClass": "fa-solid fa-seedling",
+        "description": "The meditation system helps the user experience lower stress and less anxiety with our meditation sessions,the system allows users to relax through simple & effective meditation methods."
+      },
+      {
+        "title": "Private Sessions",
+        "iconClass": "fa fa-lock",
+        "description": "Provide high performance, High quality private sessions with psychiatrists, the user can book a private session with the psychiatrist and he has some privileges as he can communicate with the psychiatrist through video chat."
+      },
+      {
+        "title": "Mood Tracker",
+        "iconClass": "fa-solid fa-hand-holding-heart",
+        "description": "Mood statics will track the changes that will happen in patient mood and any progress will happen through a set of questions."
+      }
+    ],
+    "centerImage": "/img/front.png",
+    "highlightImage": "/img/spark.png"
+  },
+  "speciality": {
+    "title": "SPECIALITY",
+    "items": [
+      {
+        "title": "Free App",
+        "iconClass": "fa fa-rocket",
+        "description": "LOQUI is affordable and all of the materials are totally free.",
+        "animationClass": "wow animated fadeInLeft"
+      },
+      {
+        "title": "In App Purchases",
+        "iconClass": "fa fa-usd",
+        "description": "Unlock premium content and book your psychiatrist with our wonderful in-app purchase system.",
+        "animationClass": "animation-box wow bounceIn animated"
+      },
+      {
+        "title": "Easy to Use",
+        "iconClass": "fa fa-bolt",
+        "description": "The system is very easy to learn and the navigation is easy to use.",
+        "animationClass": "wow animated fadeInRight"
+      }
+    ]
+  },
+  "featureRows": [
+    {
+      "title": "Interactive Experience Features",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet dignissim mauris, ut congue augue. Donec facilisis tempor lacus..",
+      "image": "/img/mb2.png",
+      "imageAlt": "Interactive experience features",
+      "imagePosition": "left",
+      "imageClassName": "pull-right left-img",
+      "imageAnimationClass": "wow animated fadeInLeft",
+      "contentAnimationClass": "wow animated fadeInRight",
+      "contentClassName": "features-list",
+      "listClassName": "right",
+      "chevronSide": "right",
+      "items": [
+        { "text": "Fully reality virtual experience" },
+        { "text": "High quality private sessions" },
+        { "text": "A mood tracker for easier diagnosis" },
+        { "text": "3D Modeling consists of three levels" },
+        { "text": "AI companion Chatbot" }
+      ]
+    },
+    {
+      "title": "Relaxation and Mindfulness Features",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet dignissim mauris, ut congue augue. Donec facilisis tempor lacus.",
+      "image": "/img/mb2v.png",
+      "imageAlt": "Relaxation and mindfulness features",
+      "imagePosition": "right",
+      "imageClassName": "pull-left right-img",
+      "imageAnimationClass": "wow animated fadeInRight",
+      "contentAnimationClass": "wow animated fadeInLeft",
+      "contentClassName": "features-list-left",
+      "listClassName": "left",
+      "chevronSide": "left",
+      "items": [
+        { "text": "Breathing Programs" },
+        { "text": "Articles Section" },
+        { "text": "Special Books" },
+        { "text": "Sleeping Stories" },
+        { "text": "Meditation Music" }
+      ]
+    }
+  ],
+  "gallery": {
+    "title": "SCREENSHOTS"
+  },
+  "screenshots": [
+    { "full": "/img/1.jpg", "alt": "Screenshot 1" },
+    { "full": "/img/2.jpg", "alt": "Screenshot 2" },
+    { "full": "/img/3.jpg", "alt": "Screenshot 3" },
+    { "full": "/img/4.jpg", "alt": "Screenshot 4" },
+    { "full": "/img/5.jpg", "alt": "Screenshot 5" },
+    { "full": "/img/6.jpg", "alt": "Screenshot 6" },
+    { "full": "/img/7.jpg", "alt": "Screenshot 7" },
+    { "full": "/img/8.jpg", "alt": "Screenshot 8" },
+    { "full": "/img/9.jpg", "alt": "Screenshot 9" },
+    { "full": "/img/10.jpg", "alt": "Screenshot 10" }
+  ],
+  "testimonials": [
+    {
+      "name": "Alexa Henry",
+      "comment": "Such a powerful app that has positively impacted my life."
+    },
+    {
+      "name": "Sam Hausser",
+      "comment": "Great app it really helped me to get over my social anxiety."
+    },
+    {
+      "name": "Laufey bee",
+      "comment": "It has been an invaluable resource in my journey to overcome social anxiety."
+    }
+  ],
+  "contact": {
+    "formTitle": "Leave A Message",
+    "items": [
+      {
+        "title": "Address",
+        "iconClass": "fa-sharp fa-solid fa-location-dot",
+        "animationClass": "wow animated fadeInLeft",
+        "lines": [
+          { "text": "Cairo, 353" },
+          { "text": "Mansoura , Egypt" }
+        ]
+      },
+      {
+        "title": "Phone",
+        "iconClass": "fa fa-phone",
+        "animationClass": "wow animated fadeInLeft",
+        "lines": [
+          { "text": "Local: 1-200-123-hello" },
+          { "text": "Mobile: 2-800-123-hello" }
+        ]
+      },
+      {
+        "title": "Fax",
+        "iconClass": "fa fa-print",
+        "animationClass": "wow animated fadeInRight",
+        "lines": [
+          { "text": "Office: 2148-287-8300" },
+          { "text": "Home: 2528-782-8200" }
+        ]
+      },
+      {
+        "title": "Email Address",
+        "iconClass": "fa fa-envelope",
+        "animationClass": "wow animated fadeInRight",
+        "lines": [
+          { "text": "info@korabica.com", "href": "mailto:info@korabica.com" },
+          { "text": "www.korabica.com", "href": "https://www.korabica.com" }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "brand": "loqui",
+    "creditLabel": "LOQUI",
+    "creditLink": "http://www.google.com",
+    "copyright": "©2023 LOQUI, All Rights Reserved",
+    "socialLinks": [
+      {
+        "label": "Facebook",
+        "href": "#",
+        "iconClass": "fa-brands fa-facebook",
+        "animationClass": "fadeInLeft",
+        "networkClass": "facebook"
+      },
+      {
+        "label": "Twitter",
+        "href": "#",
+        "iconClass": "fa-brands fa-twitter",
+        "animationClass": "fadeInRight",
+        "networkClass": "twitter"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "#",
+        "iconClass": "fa-brands fa-linkedin",
+        "animationClass": "fadeInLeft",
+        "networkClass": "linkedin"
+      },
+      {
+        "label": "Google Plus",
+        "href": "#",
+        "iconClass": "fa-brands fa-google-plus-g",
+        "animationClass": "fadeInRight",
+        "networkClass": "googleplus"
+      },
+      {
+        "label": "GitHub",
+        "href": "#",
+        "iconClass": "fa-brands fa-github",
+        "animationClass": "fadeInLeft",
+        "networkClass": "github"
+      }
+    ]
+  }
+}

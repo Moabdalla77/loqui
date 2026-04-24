@@ -1,0 +1,158 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-loading {
+  align-items: center;
+  background: linear-gradient(50deg, rgb(3, 3, 3), rgb(53, 197, 173));
+  color: #fff;
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.react-gallery-carousel {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 240px;
+  overflow: hidden;
+}
+
+.react-gallery-button,
+.react-nav-button,
+.testimonial-pagination .owl-page,
+.react-lightbox-close,
+.react-lightbox-nav {
+  background: transparent;
+  border: 0;
+}
+
+.react-gallery-button {
+  padding: 0;
+}
+
+.react-gallery-button:focus,
+.react-nav-button:focus,
+.testimonial-pagination .owl-page:focus,
+.react-lightbox-close:focus,
+.react-lightbox-nav:focus {
+  outline: 2px solid rgb(53, 197, 173);
+  outline-offset: 4px;
+}
+
+.react-gallery-button img {
+  display: block;
+}
+
+.testimonial-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.testimonial-pagination .owl-page span {
+  display: block;
+}
+
+.client-comment {
+  min-height: 72px;
+}
+
+.react-lightbox {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.92);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 30px;
+  position: fixed;
+  z-index: 10001;
+}
+
+.react-lightbox-content {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  max-width: 1100px;
+  position: relative;
+  width: 100%;
+}
+
+.react-lightbox-image {
+  border-radius: 12px;
+  max-height: 85vh;
+  max-width: 100%;
+}
+
+.react-lightbox-close {
+  color: #fff;
+  font-size: 32px;
+  position: absolute;
+  right: 0;
+  top: -50px;
+}
+
+.react-lightbox-nav {
+  color: #fff;
+  font-size: 28px;
+  padding: 16px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.react-lightbox-prev {
+  left: -70px;
+}
+
+.react-lightbox-next {
+  right: -70px;
+}
+
+@media (max-width: 991px) {
+  .header {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .react-lightbox-prev {
+    left: 10px;
+  }
+
+  .react-lightbox-next {
+    right: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .react-gallery-carousel {
+    min-height: 0;
+  }
+
+  .customNavigation {
+    position: static;
+  }
+
+  .client-comment {
+    min-height: 0;
+  }
+
+  .react-lightbox {
+    padding: 20px;
+  }
+
+  .react-lightbox-close {
+    top: -40px;
+  }
+}
